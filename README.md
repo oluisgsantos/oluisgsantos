@@ -1,22 +1,22 @@
 # Luís Gustavo
 
-### Software Developer | Python · JavaScript · HTML · CSS
+### Software Developer | Brazil
 
 Exploring technology, building ideas, creating solutions.
 
-I'm from Brazil and passionate about technology and software development. I'm continuously learning and developing my skills through studies and personal projects.
+I'm interested in software development, programming and technology. Continuously learning and developing my skills through studies and personal projects.
 
 ### About Me
 
-- Interested in software development, programming and web technologies.
-- Learning and working with Python, JavaScript, HTML and CSS.
+- Interested in software development and web technologies.
+- Exploring frontend and backend development.
 - Improving my programming logic and problem-solving skills.
 - Focused on continuous learning and professional growth.
 
 ### Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,vue,react,nodejs" />
 </p>
 
 ### Connect with Me
