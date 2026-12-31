@@ -16,7 +16,7 @@ I'm interested in software development, programming, and technology. Continuousl
 ### Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,cs,html,css,react,vue,nodejs,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,cs,swift,html,css,react,vue,nodejs,mysql" />
 </p>
 
 ### Connect with Me
